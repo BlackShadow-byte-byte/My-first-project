@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Black Shadow | Personal Portfolio</title>
+<style>
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: #090d18;
+    color: #f4f7ff;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    line-height: 1.7;
+  }
+
+  .wrap {
+    width: 90%;
+    max-width: 1080px;
+    margin: auto;
+  }
+
+  /* Navigation */
+  nav {
+    padding: 25px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .logo {
+    color: #70e1ff;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 1.1rem;
+  }
+
+  nav a {
+    color: #a8b3c7;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 0.95rem;
+    transition: color 0.25s ease;
+  }
+
+  nav a:hover {
+    color: #70e1ff;
+  }
+
+  /* Hero Section */
+  .hero {
+    padding: 80px 0;
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .hero h4 {
+    color: #70e1ff;
+    letter-spacing: 2px;
+    font-size: 0.9rem;
+    margin-bottom: 12px;
+  }
+
+  .hero h1 {
+    font-size: clamp(38px, 7vw, 72px);
+    line-height: 1.15;
+    margin-bottom: 18px;
+  }
+
+  .hero h1 span {
+    background: linear-gradient(90deg, #70e1ff, #a78bfa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .hero p {
+    font-size: 1.1rem;
+    max-width: 540px;
+    margin-bottom: 28px;
+  }
+
+  p {
+    color: #a8b3c7;
+  }
+
+  /* Buttons */
+  .btn-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .btn {
+    display: inline-block;
+    padding: 12px 26px;
+    border-radius: 30px;
+    background: linear-gradient(90deg, #42c9ec, #9c83f5);
+    color: #090d18;
+    text-decoration: none;
+    font-weight: bold;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(112, 225, 255, 0.25);
+  }
+
+  .btn-outline {
+    background: transparent;
+    color: #f4f7ff;
+    border: 1px solid #273650;
+  }
+
+  .btn-outline:hover {
+    border-color: #70e1ff;
+    box-shadow: none;
+  }
+
+  /* Sections & Cards */
+  section {
+    padding: 55px 0;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+    margin-bottom: 22px;
+  }
+
+  .card {
+    background: #111a2b;
+    border: 1px solid #273650;
+    border-radius: 18px;
+    padding: 26px;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+  }
+
+  .card:hover {
+    transform: translateY(-4px);
+    border-color: #42c9ec;
+  }
+
+  .card h3 {
+    margin-bottom: 10px;
+    color: #f4f7ff;
+  }
+
+  .card p + p {
+    margin-top: 8px;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+  }
+
+  /* Footer */
+  footer {
+    padding: 35px 0;
+    margin-top: 30px;
+    border-top: 1px solid #273650;
+    color: #a8b3c7;
+    font-size: 0.9rem;
+  }
+</style>
+</head>
+<body>
+
+<nav class="wrap">
+  <div class="logo">BLACK SHADOW</div>
+  <div>
+    <a href="#about">About</a>
+    <a href="#skills">Interests</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="wrap hero">
+  <h4>PERSONAL PORTFOLIO</h4>
+  <h1>Hasanuddin Mohammad<br>
+  <span>Hridoy Hasan Medha</span></h1>
+  <p>Welcome to my digital world. I am known as Black Shadow.</p>
+  <div class="btn-group">
+    <a class="btn" href="#about">Explore My Profile</a>
+    <a class="btn btn-outline" href="#contact">Contact Me</a>
+  </div>
+</header>
+
+<section class="wrap" id="about">
+  <h2>About Me</h2>
+  <div class="card">
+    <h3>Black Shadow</h3>
+    <p>My name is Hasanuddin Mohammad Hridoy Hasan Medha.</p>
+    <p><strong>Education:</strong> Higher Education</p>
+    <p><strong>Location:</strong> Mirpur, Dhaka, Bangladesh</p>
+    <p>I enjoy creativity, technology and digital projects.</p>
+  </div>
+</section>
+
+<section class="wrap" id="skills">
+  <h2>My Interests</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Graphic Design</h3>
+      <p>Creative design and digital artwork.</p>
+    </div>
+    <div class="card">
+      <h3>Gaming</h3>
+      <p>Gaming and game development ideas.</p>
+    </div>
+    <div class="card">
+      <h3>AI Creativity</h3>
+      <p>Exploring AI tools and content creation.</p>
+    </div>
+    <div class="card">
+      <h3>Web Development</h3>
+      <p>Learning and building websites.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="contact">
+  <h2>Contact Me</h2>
+  <div class="card">
+    <p>Welcome to connect with Black Shadow.</p>
+    <p>Email and social media links will be added later.</p>
+  </div>
+</section>
+
+<footer class="wrap">
+  © <span id="year"></span> Black Shadow. All rights reserved.
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
